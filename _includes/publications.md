@@ -1,5 +1,3 @@
-<h2 id="publications">Selected Publications</h2>
-
 <div class="publications">
 <ol class="bibliography">
 
@@ -22,6 +20,9 @@
       <div class="author">{{ link.authors }}</div>
       <div class="periodical"><em>{{ link.conference }}</em>
       </div>
+      {% if link.contribution %}
+      <div class="publication-contribution">{{ link.contribution }}</div>
+      {% endif %}
     <div class="links">
       {% if link.pdf %} 
       <a href="{{ link.pdf }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>

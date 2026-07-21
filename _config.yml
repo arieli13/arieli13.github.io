@@ -14,8 +14,6 @@ canonical: https://arieli13.github.io/
 # Links 
 # If you don't need one of them, you may delete the corresponding line.
 google_scholar: https://scholar.google.com/citations?user=p656INIAAAAJ&hl=en
-cv_link: assets/files/curriculum_vitae.pdf
-github_link: https://github.com/arieli13
 linkedin: https://www.linkedin.com/in/arieli13
 
 # Images (e.g., your profile picture and your website's favicon) 
@@ -42,6 +40,8 @@ remote_theme: yaoyao-liu/minimal-light
 
 # The following files will be removed from the generated website.
 exclude:
+  - .bundle/
+  - vendor/
   - Gemfile
   - Gemfile.lock
   - README.md

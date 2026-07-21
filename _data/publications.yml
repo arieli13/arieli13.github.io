@@ -2,23 +2,32 @@ main:
   - title: "MoE-ACT: Improving Surgical Imitation Learning Policies through Supervised Mixture-of-Experts"
     authors: Lorenzo Mazza*, <strong>Ariel Rodriguez*</strong>, R. Younis, M. Lelis, O. Hellig, C. Li, et al.
     conference_short: RSS
-    conference: "Robotics: Science and Systems <strong>(RSS)</strong>, 2026."
+    conference: "Accepted at Robotics: Science and Systems <strong>(RSS)</strong>, 2026."
     pdf: https://arxiv.org/abs/2601.21971
+    page: https://surgical-moe-project.github.io/rss-paper/
     notes: "* Equal contribution"
 
   - title: "LAR-MoE: Latent-Aligned Routing for Mixture of Experts in Robotic Imitation Learning"
-    authors: <strong>Ariel Rodriguez</strong>, C. Li, L. Mazza, R. Younis, O. Hellig, S. Bodenstedt, et al.
+    authors: <strong>Ariel Rodriguez*</strong>, C. Li*, L. Mazza, R. Younis, O. Hellig, S. Bodenstedt, et al.
     conference_short: IROS
-    conference: IEEE/RSJ International Conference on Intelligent Robots and Systems <strong>(IROS)</strong>, 2026.
+    conference: Accepted at the IEEE/RSJ International Conference on Intelligent Robots and Systems <strong>(IROS)</strong>, 2026.
     pdf: https://arxiv.org/abs/2603.08476
-    notes: First author
+    notes: "* Equal contribution"
 
   - title: "An Open-Source Robotics Research Platform for Autonomous Laparoscopic Surgery"
-    authors: <strong>Ariel Rodriguez</strong>, L. Mazza, M. Lelis, R. Younis, S. Bodenstedt, M. Wagner, and S. Speidel
+    authors: <strong>Ariel Rodriguez*</strong>, L. Mazza*, M. Lelis*, R. Younis, S. Bodenstedt, M. Wagner, and S. Speidel
     conference_short: IROS
-    conference: IEEE/RSJ International Conference on Intelligent Robots and Systems <strong>(IROS)</strong>, 2026.
+    conference: Accepted at the IEEE/RSJ International Conference on Intelligent Robots and Systems <strong>(IROS)</strong>, 2026.
     pdf: https://arxiv.org/abs/2603.08490
-    notes: First author
+    page: https://surgical-robot-testbed.github.io/iros_testbed_paper/
+    notes: "* Equal contribution"
+
+  - title: "Open-H-Embodiment: A Large-Scale Dataset for Enabling Foundation Models in Medical Robotics"
+    authors: N. Nelson, J. T. Chen, J. Haworth, X. Chen, L. Zbinden, D. Huang, et al., including <strong>Ariel Rodriguez</strong>
+    conference_short: Preprint
+    conference: Preprint, 2026.
+    pdf: https://arxiv.org/abs/2604.21017
+    contribution: "NCT Dresden contributed more than 150 synchronized in vivo demonstrations of endoscope guidance and tissue manipulation to NVIDIA's Open-H-Embodiment initiative."
 
   - title: "Exploring Video Recognition Models for Force Estimation in Small Bowel Surgical Retractions"
     authors: K. Wang*, <strong>Ariel Rodriguez*</strong>, M. Pfeiffer, et al.
@@ -27,9 +36,8 @@ main:
     pdf: https://doi.org/10.1007/s11548-026-03583-6
     notes: "* Equal contribution"
 
-  - title: "Open-H-Embodiment: A Large-Scale Dataset for Enabling Foundation Models in Medical Robotics"
-    authors: N. Nelson, J. T. Chen, J. Haworth, X. Chen, L. Zbinden, D. Huang, et al., including <strong>Ariel Rodriguez</strong>
-    conference_short: Preprint
-    conference: Preprint, 2026.
-    pdf: https://arxiv.org/abs/2604.21017
-    notes: Contributed in vivo surgical data
+  - title: "Deep Learning application to learn models in Cognitive Robotics"
+    authors: <strong>A. Rodríguez-Jiménez</strong>, J. Becerra-Permuy, F. Bellas-Bouza, and E. Arias-Méndez
+    conference_short: IWOBI
+    conference: IEEE International Work Conference on Bioinspired Intelligence <strong>(IWOBI)</strong>, Budapest, Hungary, 2019, pp. 15–20.
+    pdf: https://doi.org/10.1109/IWOBI47054.2019.9114531

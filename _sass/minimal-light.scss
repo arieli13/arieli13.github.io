@@ -2,27 +2,9 @@
   display: flex; 
   align-items: center;}
 
-.project-placeholder {
-  border: 1px solid #d9e2ec;
-  border-radius: 8px;
-  padding: 16px 18px;
-  margin: 12px 0 24px;
-  background: #f7f9fc;
-}
-
-.project-placeholder span {
-  color: #595959;
-}
-
-@media (prefers-color-scheme: dark) {
-  .project-placeholder {
-    border-color: #3b4252;
-    background: #282a36;
-  }
-
-  .project-placeholder span {
-    color: #dadbdf;
-  }
+.publication-contribution {
+  margin-top: 4px;
+  font-size: 0.92em;
 }
 
 .social-icons a{
@@ -617,4 +599,20 @@ footer {
   margin-left: 0px;
   display:none;
   font-family: monospace;
+}
+.collapsible-section {
+  margin: 24px 0;
+}
+
+.collapsible-section > summary {
+  color: #267CB9;
+  cursor: pointer;
+  font-size: 21px;
+  font-weight: 500;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.collapsible-section:not([open]) > summary {
+  margin-bottom: 0;
 }
