@@ -4,9 +4,7 @@ layout: homepage
 
 ## About Me
 
-I am a robot learning researcher and PhD candidate interested in developing intelligent, adaptable robotic systems. My work focuses on **imitation learning**, **reinforcement learning**, and multimodal learning for real-world robotic manipulation.
-
-I am particularly interested in connecting learning in simulation with reliable deployment on physical robots. I develop and evaluate control policies in both simulated and real-world environments, with an emphasis on robust behavior, dexterous manipulation, and learning from limited demonstrations and multimodal observations. I am also interested in generative approaches to robot learning and in adapting vision-language-action models to new tasks and robot platforms.
+I am a robot learning researcher and PhD candidate working in surgical robotics. I develop simulation environments and experimental robotic systems, integrate multimodal sensors, and train and deploy policies on physical hardware. My primary research focus is imitation learning, and I am also interested in reinforcement learning, with experience developing and supervising reinforcement learning projects. I develop and evaluate control policies across simulation and physical robotic platforms. I am interested in multimodal learning, generative approaches to robot learning, including diffusion and flow-matching policies and adapting vision-language-action models to new tasks and robot platforms.
 
 <details class="collapsible-section">
 <summary>Work Experience</summary>

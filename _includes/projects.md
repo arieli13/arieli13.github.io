@@ -1,4 +1,4 @@
-Alongside my primary research, I propose and supervise student projects in robot learning, simulation, and physical robotic systems.
+Alongside my primary research, I propose and supervise student projects in robot learning, simulation, and on-hardware robotic systems.
 
 ### Vision-Based Reinforcement Learning for Deformable-Object Manipulation
 

@@ -222,6 +222,8 @@ papertitle {
       .image.avatar img {
         border-radius: 100%;
         width: 45%;
+        aspect-ratio: 1 / 1;
+        object-fit: contain;
         padding: 20px;
         // border: 1px solid #ddd;
         // padding: 3px;
@@ -441,6 +443,7 @@ section {
   float:right;
   padding-top:4.0em;
   padding-bottom:50px;
+  font-size:10px;
 }
 
 small {
@@ -607,12 +610,20 @@ footer {
 .collapsible-section > summary {
   color: #267CB9;
   cursor: pointer;
-  font-size: 21px;
+  font-size: 15px;
   font-weight: 500;
   line-height: 1.1;
   margin-bottom: 20px;
 }
 
+.collapsible-section > summary::marker {
+  font-size: 12px;
+}
+
 .collapsible-section:not([open]) > summary {
   margin-bottom: 0;
+}
+
+.collapsible-section h3 {
+  margin-bottom: 5px;
 }

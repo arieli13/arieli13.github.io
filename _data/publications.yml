@@ -1,5 +1,5 @@
 main:
-  - title: "MoE-ACT: Improving Surgical Imitation Learning Policies through Supervised Mixture-of-Experts"
+  - title: "Supervised Mixture-of-Experts for Surgical Grasping and Retraction"
     authors: Lorenzo Mazza*, <strong>Ariel Rodriguez*</strong>, R. Younis, M. Lelis, O. Hellig, C. Li, et al.
     conference_short: RSS
     conference: "Accepted at Robotics: Science and Systems <strong>(RSS)</strong>, 2026."
