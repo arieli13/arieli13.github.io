@@ -200,6 +200,10 @@ h2 {
   font-size: 157%;
 }
 
+section > h2:not(:first-child) {
+  margin-top: 3rem;
+}
+
 p, ul, ol, table, pre, dl {
   margin:0 0 20px;
 }

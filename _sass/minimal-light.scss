@@ -254,6 +254,10 @@ h2 {
   font-size: 157%;
 }
 
+section > h2:not(:first-child) {
+  margin-top: 3rem;
+}
+
 @media (prefers-color-scheme: dark) {
   h1, h3, h4, h5, h6 {
     color:rgb(62, 183, 240);
