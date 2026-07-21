@@ -2,6 +2,29 @@
   display: flex; 
   align-items: center;}
 
+.project-placeholder {
+  border: 1px solid #d9e2ec;
+  border-radius: 8px;
+  padding: 16px 18px;
+  margin: 12px 0 24px;
+  background: #f7f9fc;
+}
+
+.project-placeholder span {
+  color: #595959;
+}
+
+@media (prefers-color-scheme: dark) {
+  .project-placeholder {
+    border-color: #3b4252;
+    background: #282a36;
+  }
+
+  .project-placeholder span {
+    color: #dadbdf;
+  }
+}
+
 .social-icons a{
   display:inline-block;
   height:2.4rem;
