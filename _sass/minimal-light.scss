@@ -443,7 +443,7 @@ section {
   float:right;
   padding-top:4.0em;
   padding-bottom:50px;
-  font-size:10px;
+  font-size:16px;
 }
 
 small {
@@ -610,14 +610,14 @@ footer {
 .collapsible-section > summary {
   color: #267CB9;
   cursor: pointer;
-  font-size: 15px;
+  font-size: 24px;
   font-weight: 500;
   line-height: 1.1;
   margin-bottom: 20px;
 }
 
 .collapsible-section > summary::marker {
-  font-size: 12px;
+  font-size: 19px;
 }
 
 .collapsible-section:not([open]) > summary {
